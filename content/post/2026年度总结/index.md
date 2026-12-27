@@ -4,7 +4,7 @@ title = "2026"
 date = "2026-12-26"
 description = "对于今年这一年重大事件的回顾和复盘"
 series = ["Themes Guide"]
-hidden = true
+
 +++
 
 还有一周2026年就结束了，我感觉对我来说今年真的发生了很多，是一个值得我复盘的一年。
